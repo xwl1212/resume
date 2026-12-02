@@ -1,0 +1,9 @@
+# 简历源文件（Word / PDF 含完整手机号，不上传）
+*.docx
+*.pdf
+*.doc
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
