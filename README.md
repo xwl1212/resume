@@ -40,12 +40,12 @@
 
 代码：[github.com/xwl1212/ac01](https://github.com/xwl1212/ac01)
 
-### 车载 CAN 节点与 UDS 诊断服务
+### 车载 CAN 节点与 UDS 诊断服务（开发中）
 
 `STM32 bxCAN` · `SN65HVD230` · `CAN 2.0A/B` · `UDS`
 
-- 搭建 CAN 节点并完成 Loopback 自测，再进行双节点真实收发，验证波特率与帧格式配置。
-- 规划实现 UDS 0x10 会话控制、0x3E 保持连接、0x22 按 DID 读取数据，并作为独立任务接入 RTOS。
+- 基于 STM32 内置 bxCAN 与 SN65HVD230 收发器搭建 CAN 节点，按 CAN 2.0A/B 配置位时序与验收滤波，完成 Loopback 自测后转入双节点收发。
+- 实现 UDS（ISO 14229）0x10 会话控制、0x3E 保持连接、0x22 按 DID 读取数据，作为独立任务接入 RTOS。
 
 代码：[github.com/xwl1212/stm32-can-node](https://github.com/xwl1212/stm32-can-node)
 
